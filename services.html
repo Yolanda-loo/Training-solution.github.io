@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services & Courses | Kaizen Systems Innovations</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <!-- Business Logo / Text Identity -->
+                    <div class="flex-shrink-0 flex flex-col justify-center">
+                        <span class="text-xl font-black tracking-wider text-slate-900">KAIZEN SYSTEMS</span>
+                        <span class="text-xs font-bold tracking-widest text-blue-600 uppercase">Innovations</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu Navigation Links -->
+                <div class="hidden md:flex items-center space-x-8 font-medium">
+                    <a href="index.html" class="text-slate-600 hover:text-blue-600 transition-colors px-1 py-2">Home</a>
+                    <a href="services.html" class="text-blue-600 border-b-2 border-blue-600 px-1 py-2">Services & Courses</a>
+                    <a href="contact.html" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg shadow-sm transition-all">Contact Us</a>
+                </div>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <div class="flex md:hidden items-center">
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-blue-600 focus:outline-none p-2 rounded-lg transition-colors cursor-pointer" aria-label="Toggle Menu">
+                        <i id="menu-icon" class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer Menu Container -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-50 border-t border-slate-100 transition-all">
+            <div class="px-4 pt-3 pb-4 space-y-3 font-medium">
+                <a href="index.html" class="block text-slate-600 hover:text-blue-600 hover:bg-slate-100 px-3 py-2.5 rounded-xl transition-all">Home</a>
+                <a href="services.html" class="block text-blue-600 bg-blue-50/50 px-3 py-2.5 rounded-xl font-semibold">Services & Courses</a>
+                <a href="contact.html" class="block bg-blue-600 text-white text-center px-4 py-3 rounded-xl font-semibold shadow-sm transition-all">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER BLOCK -->
+    <section class="bg-slate-900 text-white py-16 text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-4xl mx-auto px-4 relative z-10">
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Our Core Capabilities</h1>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto">
+                Empowering corporate teams and public institutions through data-driven interventions and workplace transformation programs.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 1: MANAGEMENT CONSULTING -->
+    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+            <span class="text-xs font-bold tracking-widest text-blue-600 uppercase block mb-2">Pillar One</span>
+            <h2 class="text-3xl font-bold text-slate-900 tracking-tight">Management Consulting & Strategy</h2>
+            <p class="text-slate-600 mt-2 max-w-3xl">Optimizing high-level operational structures, policy architectures, and structural change management pathways.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-3">Strategy Analysis</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Detailed diagnostic assessment of legacy operational mechanics to target friction points, reduce redundancies, and build strategic growth models.
+                </p>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-arrows-spin"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-3">Change Management</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Guiding institutional workforces through structural re-alignments, cultural transitions, and process system adoptions with zero productivity friction.
+                </p>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all">
+                <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-6">
+                    <i class="fa-solid fa-building-shield"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 mb-3">Institutional Reform</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    Modernizing internal policies, standard operating procedures (SOPs), and functional frameworks to match regulatory compliance standards.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HORIZONTAL RULE DIVIDER -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><hr class="border-slate-200"></div>
+
+    <!-- SECTION 2: TRAINING PROGRAMS -->
+    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+            <span class="text-xs font-bold tracking-widest text-blue-600 uppercase block mb-2">Pillar Two</span>
+            <h2 class="text-3xl font-bold text-slate-900 tracking-tight">Workplace Skills Development</h2>
+            <p class="text-slate-600 mt-2 max-w-3xl">Targeted professional training programs calibrated to develop administrative, human resource, and operational capabilities.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Program 1 -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between p-6">
+                <div>
+                    <span class="bg-amber-100 text-amber-800 text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider">Leadership</span>
+                    <h4 class="font-bold text-slate-900 text-lg mt-3 mb-2">Diversity Management</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Fostering inclusive workplace configurations, cross-cultural equity, and cohesive cross-functional workforce communication.</p>
+                </div>
+                <div class="pt-6 border-t border-slate-100 mt-4 flex items-center justify-between text-xs font-semibold text-blue-600">
+                    <span>Corporate Workshop</span>
+                    <i class="fa-solid fa-graduation-cap text-slate-400 text-sm"></i>
+                </div>
+            </div>
+
+            <!-- Program 2 -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between p-6">
+                <div>
+                    <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider">Operations</span>
+                    <h4 class="font-bold text-slate-900 text-lg mt-3 mb-2">Office Administration</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Enhancing administrative productivity, execution architecture, database accuracy, and corporate filing governance.</p>
+                </div>
+                <div class="pt-6 border-t border-slate-100 mt-4 flex items-center justify-between text-xs font-semibold text-blue-600">
+                    <span>Skills Program</span>
+                    <i class="fa-solid fa-graduation-cap text-slate-400 text-sm"></i>
+                </div>
+            </div>
+
+            <!-- Program 3 -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between p-6">
+                <div>
+                    <span class="bg-rose-100 text-rose-800 text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider">Human Capital</span>
+                    <h4 class="font-bold text-slate-900 text-lg mt-3 mb-2">Labor Relations</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Navigating localized operational legal compliance structures, conflict resolution, and mutual bargaining mechanisms.</p>
+                </div>
+                <div class="pt-6 border-t border-slate-100 mt-4 flex items-center justify-between text-xs font-semibold text-blue-600">
+                    <span>Compliance Aligned</span>
+                    <i class="fa-solid fa-graduation-cap text-slate-400 text-sm"></i>
+                </div>
+            </div>
+
+            <!-- Program 4 -->
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col justify-between p-6">
+                <div>
+                    <span class="bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider">Productivity</span>
+                    <h4 class="font-bold text-slate-900 text-lg mt-3 mb-2">The Kaizen Principles</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Practical deployment training focusing on modern execution methodologies and ongoing efficiency improvements.</p>
+                </div>
+                <div class="pt-6 border-t border-slate-100 mt-4 flex items-center justify-between text-xs font-semibold text-blue-600">
+                    <span>Flagship Masterclass</span>
+                    <i class="fa-solid fa-graduation-cap text-slate-400 text-sm"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="bg-blue-600 text-white py-12 text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-2xl font-bold mb-2">Need a Bespoke Curated Program?</h3>
+            <p class="text-blue-100 text-sm mb-6 max-w-md mx-auto">We configure targeted training models adjusted specifically to your organization's precise operating requirements.</p>
+            <a href="contact.html" class="inline-block bg-white text-blue-600 font-bold px-6 py-3 rounded-xl shadow-sm hover:bg-blue-50 transition-all text-sm">
+                Request Tailored Curriculum
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER COMPONENT -->
+    <footer class="bg-slate-900 text-slate-400 py-8 border-t border-slate-800 text-center text-xs">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2026 Kaizen Systems Innovations. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT FOR MOBILE DRAWER TOGGLE -->
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+    </script>
+
+</body>
+</html>
